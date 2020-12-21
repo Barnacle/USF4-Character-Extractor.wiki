@@ -1,4 +1,4 @@
-Exporting models and animations to Blender.
+**Exporting models and animations to Blender.**
 
 Get SMD Add-on for Blender here: http://steamreview.org/BlenderSourceTools/  
 
