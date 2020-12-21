@@ -37,4 +37,4 @@ Should reduce anim. file size by removing unnecessary key frames for every bone.
 4. Go in "Object Data Properties" and uncheck "Auto Smooth" in "Normals".   
 ![](https://i.imgur.com/CwqDojA.png)  
 5. Attach materials and this is it...  
-![](https://i.imgur.com/ZzwWvuv.png)
+![](https://i.imgur.com/HWlz3pK.png)
