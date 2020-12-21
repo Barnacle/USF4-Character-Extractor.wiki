@@ -23,7 +23,7 @@ Be aware, that this is the only setting required to be checked for "T-Posed char
 This setting is required to be checked (AND "Replace skeleton") for "Start-Posed characters" like Ryu. 
 ![](https://i.imgur.com/T10CwNr.png)  
 * **Reference frame**  
-Keeps reference "T-Pose" or "Start-Pose" as frame 0. Check it if you need really need it.  
+Keeps reference "T-Pose" or "Start-Pose" as frame 0. Check it if you really need it.  
 * **Small Anim. SMD**  
 Should reduce anim. file size by removing unnecessary key frames for every bone. 
 
