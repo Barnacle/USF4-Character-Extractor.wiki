@@ -2,7 +2,7 @@ Exporting models and animations to Blender.
 
 Get SMD Add-on for Blender here: http://steamreview.org/BlenderSourceTools/  
 
-1. Open an *.emo file from battle\chara sub-directories.  
+1. Open an *.emo file from "battle\chara" sub-directory.  
 For exporting animations it's important, that *.ema files are presented in the directory with *.emo file.  
 2. Click "Extract" button.  
 Uncheck objects you don't need in the treeview. Such as submodels in mesh, skins or camera animations (*.cam.ema).
