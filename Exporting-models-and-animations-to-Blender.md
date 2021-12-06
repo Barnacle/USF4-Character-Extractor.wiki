@@ -17,11 +17,9 @@ By default it's set to 72 - default scale for characters in Source Engine. Chang
 * **Replace skeleton**  
 Keep it checked in order to fix skewed models after importing animations in Blender.  
 This setting replaces default skeleton from *.emo file with the correct one from *.ema file.  
-Be aware, that this is the only setting required to be checked for "T-Posed characters" like Juri, for example:  
-![](https://i.imgur.com/CSXJ80M.png)  
 * **Star-Pose Fix**  
-This setting is required to be checked (AND "Replace skeleton") for "Start-Posed characters" like Ryu. 
-![](https://i.imgur.com/T10CwNr.png)  
+This setting is required to be checked (AND "Replace skeleton") if you see skeleton mismatch after importing model into Blender. 
+![](https://i.imgur.com/x98KFkn.png)  
 * **Reference frame**  
 Keeps reference "T-Pose" or "Start-Pose" as frame 0. Check it if you really need it.  
 * **Small Anim. SMD**  
