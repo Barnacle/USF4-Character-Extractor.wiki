@@ -18,7 +18,7 @@ By default it's set to 72 - default scale for characters in Source Engine. Chang
 Keep it checked in order to fix skewed models after importing animations in Blender.  
 This setting replaces default skeleton from *.emo file with the correct one from *.ema file.  
 * **Star-Pose Fix**  
-This setting is required to be checked (AND "Replace skeleton") if you see skeleton mismatch after importing model into Blender. 
+This setting is required to be checked (AND "Replace skeleton") if you see skeleton mismatch after importing model into Blender.  
 ![](https://i.imgur.com/k9eTL76.png)  
 * **Reference frame**  
 Keeps reference "T-Pose" or "Start-Pose" as frame 0. Check it if you really need it.  
