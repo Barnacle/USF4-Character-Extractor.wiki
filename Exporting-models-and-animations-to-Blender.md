@@ -1,3 +1,12 @@
+
+***
+
+**Please, check this tool too: [USF4/SFxT Animation Editor](https://www.deviantart.com/jingojungle1707/art/USF4-SFxT-Animation-Editor-Early-build-905674087)**
+
+
+***
+
+
 **Exporting Street Fighter 4 models and animations to Blender.**
 
 Get SMD Add-on for Blender here: http://steamreview.org/BlenderSourceTools/  
