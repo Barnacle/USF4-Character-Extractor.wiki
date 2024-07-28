@@ -3,6 +3,6 @@ This works like easy Animation Retargeting, but doesn't work well, if characters
 Don't forget to backup your original files.  
 
 1) Select an animation you want to copy from a first character and press "Export Binary".  
-![](https://cdn.discordapp.com/attachments/697192405723643965/697202225956651139/1.png)  
+![image](https://github.com/user-attachments/assets/8f6c012c-1293-4a53-8242-632d2fc15d61)  
 2) Open your target character and add exported binary from previous character to this one.  
-![](https://cdn.discordapp.com/attachments/697192405723643965/697202434153644112/3.png)
+![image](https://github.com/user-attachments/assets/80e15588-60e9-4265-adc5-bb937913563d)
